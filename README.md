@@ -1,4 +1,4 @@
-# AI Applyd
+# GetMattered
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,62 +64,64 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI Applyd is a job-application automation platform for candidates: it scores a resume against a posting for ATS compatibility, rewrites the resume and writes a cover letter per role, prepares interview material, matches new postings to a profile, and fills and submits applications on the employer's own hiring system across 15 ATS platforms (Workday, Greenhouse, Lever, Ashby, Workable, iCIMS, SmartRecruiters and more), counting an application as sent only when the employer's system confirms it. It publishes a hosted remote MCP server at mcp.aiapplyd.com/mcp (OAuth 2.1, 17 tools, listed in the official MCP Registry as com.aiapplyd/aiapplyd) with an MIT-licensed stdio bridge on GitHub, and serves the OpenAPI 3.0 description of its application backend at api.aiapplyd.com/api/v1/openapi.json.
+GetMattered is a job-application automation platform for candidates: it scores a resume against a posting for ATS compatibility, rewrites the resume and writes a cover letter per role, prepares interview material, matches new postings to a profile, and fills and submits applications on the employer's own hiring system across 15 ATS platforms (Workday, Greenhouse, Lever, Ashby, Workable, iCIMS, SmartRecruiters and more), counting an application as sent only when the employer's system confirms it. It publishes a hosted remote MCP server at mcp.getmattered.com/mcp (OAuth 2.1, 17 tools, listed in the official MCP Registry as com.getmattered/getmattered) with an MIT-licensed stdio bridge on GitHub, and serves the OpenAPI 3.0 description of its application backend at api.getmattered.com/api/v1/openapi.json.
 
 **Areas:** Job Search · Recruiting · Resume · Applicant Tracking Systems · Careers · Artificial Intelligence · MCP · Automation
 
-## AI Applyd on APIs.io
+## GetMattered on APIs.io
 
-Everything profiled for AI Applyd is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aiapplyd/](https://apis.io/providers/aiapplyd/)** — or go straight to one of the APIs or properties below.
+Everything profiled for GetMattered is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/getmattered/](https://apis.io/providers/getmattered/)** — or go straight to one of the APIs or properties below.
 
-### APIs (46)
+### APIs (48)
 
-- [AI Applyd MCP Server](https://apis.io/apis/aiapplyd/ai-applyd-mcp-server/) — Hosted remote MCP server (streamable HTTP, with a legacy SSE endpoint; OAuth 2.1 with PKCE, dynamic client registration and Client ID Metadata Documents),…
-- [AI Applyd Account API](https://apis.io/apis/aiapplyd/aiapplyd-account-api/) — The account API from AI Applyd — 3 operation(s) for account.
-- [AI Applyd Achievements API](https://apis.io/apis/aiapplyd/aiapplyd-achievements-api/) — The achievements API from AI Applyd — 1 operation(s) for achievements.
-- [AI Applyd AI API](https://apis.io/apis/aiapplyd/aiapplyd-ai-api/) — The ai API from AI Applyd — 6 operation(s) for ai.
-- [AI Applyd AI Persona API](https://apis.io/apis/aiapplyd/aiapplyd-ai-persona-api/) — The ai-persona API from AI Applyd — 5 operation(s) for ai-persona.
-- [AI Applyd Analytics API](https://apis.io/apis/aiapplyd/aiapplyd-analytics-api/) — The analytics API from AI Applyd — 3 operation(s) for analytics.
-- [AI Applyd Application Profile API](https://apis.io/apis/aiapplyd/aiapplyd-application-profile-api/) — The application-profile API from AI Applyd — 2 operation(s) for application-profile.
-- [AI Applyd Applications API](https://apis.io/apis/aiapplyd/aiapplyd-applications-api/) — The applications API from AI Applyd — 39 operation(s) for applications.
-- [AI Applyd Ats API](https://apis.io/apis/aiapplyd/aiapplyd-ats-api/) — The ats API from AI Applyd — 2 operation(s) for ats.
-- [AI Applyd Auth API](https://apis.io/apis/aiapplyd/aiapplyd-auth-api/) — Authentication and authorization
-- [AI Applyd Billing API](https://apis.io/apis/aiapplyd/aiapplyd-billing-api/) — Subscription and billing management
-- [AI Applyd Blog API](https://apis.io/apis/aiapplyd/aiapplyd-blog-api/) — The blog API from AI Applyd — 8 operation(s) for blog.
-- [AI Applyd Companies API](https://apis.io/apis/aiapplyd/aiapplyd-companies-api/) — The companies API from AI Applyd — 2 operation(s) for companies.
-- [AI Applyd Dashboard API](https://apis.io/apis/aiapplyd/aiapplyd-dashboard-api/) — The dashboard API from AI Applyd — 1 operation(s) for dashboard.
-- [AI Applyd Email Preferences API](https://apis.io/apis/aiapplyd/aiapplyd-email-preferences-api/) — The email-preferences API from AI Applyd — 3 operation(s) for email-preferences.
-- [AI Applyd Follow Ups API](https://apis.io/apis/aiapplyd/aiapplyd-follow-ups-api/) — The follow-ups API from AI Applyd — 5 operation(s) for follow-ups.
-- [AI Applyd Integrations API](https://apis.io/apis/aiapplyd/aiapplyd-integrations-api/) — The integrations API from AI Applyd — 4 operation(s) for integrations.
-- [AI Applyd Job Matches API](https://apis.io/apis/aiapplyd/aiapplyd-job-matches-api/) — The job-matches API from AI Applyd — 15 operation(s) for job-matches.
-- [AI Applyd Jobs API](https://apis.io/apis/aiapplyd/aiapplyd-jobs-api/) — The jobs API from AI Applyd — 15 operation(s) for jobs.
-- [AI Applyd Locations API](https://apis.io/apis/aiapplyd/aiapplyd-locations-api/) — The locations API from AI Applyd — 4 operation(s) for locations.
-- [AI Applyd MCP API](https://apis.io/apis/aiapplyd/aiapplyd-mcp-api/) — The mcp API from AI Applyd — 1 operation(s) for mcp.
-- [AI Applyd Notifications API](https://apis.io/apis/aiapplyd/aiapplyd-notifications-api/) — The notifications API from AI Applyd — 5 operation(s) for notifications.
-- [AI Applyd Observability API](https://apis.io/apis/aiapplyd/aiapplyd-observability-api/) — The observability API from AI Applyd — 1 operation(s) for observability.
-- [AI Applyd Onboarding API](https://apis.io/apis/aiapplyd/aiapplyd-onboarding-api/) — The onboarding API from AI Applyd — 8 operation(s) for onboarding.
-- [AI Applyd Outreach API](https://apis.io/apis/aiapplyd/aiapplyd-outreach-api/) — The outreach API from AI Applyd — 4 operation(s) for outreach.
-- [AI Applyd Overview API](https://apis.io/apis/aiapplyd/aiapplyd-overview-api/) — The overview API from AI Applyd — 2 operation(s) for overview.
-- [AI Applyd Pricing API](https://apis.io/apis/aiapplyd/aiapplyd-pricing-api/) — The pricing API from AI Applyd — 2 operation(s) for pricing.
-- [AI Applyd Proof Points API](https://apis.io/apis/aiapplyd/aiapplyd-proof-points-api/) — The proof-points API from AI Applyd — 3 operation(s) for proof-points.
-- [AI Applyd Public Ats Score API](https://apis.io/apis/aiapplyd/aiapplyd-public-ats-score-api/) — The public-ats-score API from AI Applyd — 2 operation(s) for public-ats-score.
-- [AI Applyd Public Cancellation API](https://apis.io/apis/aiapplyd/aiapplyd-public-cancellation-api/) — The public-cancellation API from AI Applyd — 2 operation(s) for public-cancellation.
-- [AI Applyd Public Competitors API](https://apis.io/apis/aiapplyd/aiapplyd-public-competitors-api/) — The public-competitors API from AI Applyd — 3 operation(s) for public-competitors.
-- [AI Applyd Public Deletion API](https://apis.io/apis/aiapplyd/aiapplyd-public-deletion-api/) — The public-deletion API from AI Applyd — 2 operation(s) for public-deletion.
-- [AI Applyd Public Reviews API](https://apis.io/apis/aiapplyd/aiapplyd-public-reviews-api/) — The public-reviews API from AI Applyd — 1 operation(s) for public-reviews.
-- [AI Applyd Referrals API](https://apis.io/apis/aiapplyd/aiapplyd-referrals-api/) — The referrals API from AI Applyd — 3 operation(s) for referrals.
-- [AI Applyd Relay Inbox API](https://apis.io/apis/aiapplyd/aiapplyd-relay-inbox-api/) — The relay-inbox API from AI Applyd — 12 operation(s) for relay-inbox.
-- [AI Applyd Resume Builder API](https://apis.io/apis/aiapplyd/aiapplyd-resume-builder-api/) — The resume-builder API from AI Applyd — 17 operation(s) for resume-builder.
-- [AI Applyd Reviews API](https://apis.io/apis/aiapplyd/aiapplyd-reviews-api/) — The reviews API from AI Applyd — 1 operation(s) for reviews.
-- [AI Applyd Saved Searches API](https://apis.io/apis/aiapplyd/aiapplyd-saved-searches-api/) — The saved-searches API from AI Applyd — 2 operation(s) for saved-searches.
-- [AI Applyd Search API](https://apis.io/apis/aiapplyd/aiapplyd-search-api/) — The search API from AI Applyd — 2 operation(s) for search.
-- [AI Applyd Star Stories API](https://apis.io/apis/aiapplyd/aiapplyd-star-stories-api/) — The star-stories API from AI Applyd — 5 operation(s) for star-stories.
-- [AI Applyd Support API](https://apis.io/apis/aiapplyd/aiapplyd-support-api/) — The support API from AI Applyd — 2 operation(s) for support.
-- [AI Applyd System API](https://apis.io/apis/aiapplyd/aiapplyd-system-api/) — System health and diagnostics
-- [AI Applyd Tracking API](https://apis.io/apis/aiapplyd/aiapplyd-tracking-api/) — The tracking API from AI Applyd — 3 operation(s) for tracking.
-- [AI Applyd User Documents API](https://apis.io/apis/aiapplyd/aiapplyd-user-documents-api/) — The user-documents API from AI Applyd — 16 operation(s) for user-documents.
-- [AI Applyd User Preferences API](https://apis.io/apis/aiapplyd/aiapplyd-user-preferences-api/) — The user-preferences API from AI Applyd — 1 operation(s) for user-preferences.
-- [AI Applyd Linked In API](https://apis.io/apis/aiapplyd/aiapplyd-linked-in-api/) — The Linked In API from AI Applyd — 3 operation(s) for linked in.
+- [GetMattered MCP Server](https://apis.io/apis/getmattered/getmattered-mcp-server/) — Hosted remote MCP server (streamable HTTP, with a legacy SSE endpoint; OAuth 2.1 with PKCE, dynamic client registration and Client ID Metadata Documents),…
+- [GetMattered Account API](https://apis.io/apis/getmattered/getmattered-account-api/) — The account API from GetMattered — 3 operation(s) for account.
+- [GetMattered Achievements API](https://apis.io/apis/getmattered/getmattered-achievements-api/) — The achievements API from GetMattered — 1 operation(s) for achievements.
+- [GetMattered AI API](https://apis.io/apis/getmattered/getmattered-ai-api/) — The ai API from GetMattered — 6 operation(s) for ai.
+- [GetMattered AI Persona API](https://apis.io/apis/getmattered/getmattered-ai-persona-api/) — The ai-persona API from GetMattered — 5 operation(s) for ai-persona.
+- [GetMattered Analytics API](https://apis.io/apis/getmattered/getmattered-analytics-api/) — The analytics API from GetMattered — 3 operation(s) for analytics.
+- [GetMattered Application Profile API](https://apis.io/apis/getmattered/getmattered-application-profile-api/) — The application-profile API from GetMattered — 2 operation(s) for application-profile.
+- [GetMattered Applications API](https://apis.io/apis/getmattered/getmattered-applications-api/) — The applications API from GetMattered — 39 operation(s) for applications.
+- [GetMattered Ats API](https://apis.io/apis/getmattered/getmattered-ats-api/) — The ats API from GetMattered — 2 operation(s) for ats.
+- [GetMattered Auth API](https://apis.io/apis/getmattered/getmattered-auth-api/) — Authentication and authorization
+- [GetMattered Billing API](https://apis.io/apis/getmattered/getmattered-billing-api/) — Subscription and billing management
+- [GetMattered Blog API](https://apis.io/apis/getmattered/getmattered-blog-api/) — The blog API from GetMattered — 8 operation(s) for blog.
+- [GetMattered Companies API](https://apis.io/apis/getmattered/getmattered-companies-api/) — The companies API from GetMattered — 2 operation(s) for companies.
+- [GetMattered Dashboard API](https://apis.io/apis/getmattered/getmattered-dashboard-api/) — The dashboard API from GetMattered — 1 operation(s) for dashboard.
+- [GetMattered Email Preferences API](https://apis.io/apis/getmattered/getmattered-email-preferences-api/) — The email-preferences API from GetMattered — 3 operation(s) for email-preferences.
+- [GetMattered Follow Ups API](https://apis.io/apis/getmattered/getmattered-follow-ups-api/) — The follow-ups API from GetMattered — 5 operation(s) for follow-ups.
+- [GetMattered Integrations API](https://apis.io/apis/getmattered/getmattered-integrations-api/) — The integrations API from GetMattered — 4 operation(s) for integrations.
+- [GetMattered Job Matches API](https://apis.io/apis/getmattered/getmattered-job-matches-api/) — The job-matches API from GetMattered — 15 operation(s) for job-matches.
+- [GetMattered Jobs API](https://apis.io/apis/getmattered/getmattered-jobs-api/) — The jobs API from GetMattered — 15 operation(s) for jobs.
+- [GetMattered Locations API](https://apis.io/apis/getmattered/getmattered-locations-api/) — The locations API from GetMattered — 4 operation(s) for locations.
+- [GetMattered MCP API](https://apis.io/apis/getmattered/getmattered-mcp-api/) — The mcp API from GetMattered — 1 operation(s) for mcp.
+- [GetMattered Notifications API](https://apis.io/apis/getmattered/getmattered-notifications-api/) — The notifications API from GetMattered — 5 operation(s) for notifications.
+- [GetMattered Observability API](https://apis.io/apis/getmattered/getmattered-observability-api/) — The observability API from GetMattered — 1 operation(s) for observability.
+- [GetMattered Onboarding API](https://apis.io/apis/getmattered/getmattered-onboarding-api/) — The onboarding API from GetMattered — 8 operation(s) for onboarding.
+- [GetMattered Outreach API](https://apis.io/apis/getmattered/getmattered-outreach-api/) — The outreach API from GetMattered — 4 operation(s) for outreach.
+- [GetMattered Overview API](https://apis.io/apis/getmattered/getmattered-overview-api/) — The overview API from GetMattered — 2 operation(s) for overview.
+- [GetMattered Pricing API](https://apis.io/apis/getmattered/getmattered-pricing-api/) — The pricing API from GetMattered — 2 operation(s) for pricing.
+- [GetMattered Proof Points API](https://apis.io/apis/getmattered/getmattered-proof-points-api/) — The proof-points API from GetMattered — 3 operation(s) for proof-points.
+- [GetMattered Public Ats Score API](https://apis.io/apis/getmattered/getmattered-public-ats-score-api/) — The public-ats-score API from GetMattered — 2 operation(s) for public-ats-score.
+- [GetMattered Public Cancellation API](https://apis.io/apis/getmattered/getmattered-public-cancellation-api/) — The public-cancellation API from GetMattered — 2 operation(s) for public-cancellation.
+- [GetMattered Public Competitors API](https://apis.io/apis/getmattered/getmattered-public-competitors-api/) — The public-competitors API from GetMattered — 3 operation(s) for public-competitors.
+- [GetMattered Public Deletion API](https://apis.io/apis/getmattered/getmattered-public-deletion-api/) — The public-deletion API from GetMattered — 2 operation(s) for public-deletion.
+- [GetMattered Public Reviews API](https://apis.io/apis/getmattered/getmattered-public-reviews-api/) — The public-reviews API from GetMattered — 1 operation(s) for public-reviews.
+- [GetMattered Referrals API](https://apis.io/apis/getmattered/getmattered-referrals-api/) — The referrals API from GetMattered — 3 operation(s) for referrals.
+- [GetMattered Relay Inbox API](https://apis.io/apis/getmattered/getmattered-relay-inbox-api/) — The relay-inbox API from GetMattered — 12 operation(s) for relay-inbox.
+- [GetMattered Resume Builder API](https://apis.io/apis/getmattered/getmattered-resume-builder-api/) — The resume-builder API from GetMattered — 17 operation(s) for resume-builder.
+- [GetMattered Reviews API](https://apis.io/apis/getmattered/getmattered-reviews-api/) — The reviews API from GetMattered — 1 operation(s) for reviews.
+- [GetMattered Saved Searches API](https://apis.io/apis/getmattered/getmattered-saved-searches-api/) — The saved-searches API from GetMattered — 2 operation(s) for saved-searches.
+- [GetMattered Search API](https://apis.io/apis/getmattered/getmattered-search-api/) — The search API from GetMattered — 2 operation(s) for search.
+- [GetMattered Star Stories API](https://apis.io/apis/getmattered/getmattered-star-stories-api/) — The star-stories API from GetMattered — 5 operation(s) for star-stories.
+- [GetMattered Support API](https://apis.io/apis/getmattered/getmattered-support-api/) — The support API from GetMattered — 2 operation(s) for support.
+- [GetMattered System API](https://apis.io/apis/getmattered/getmattered-system-api/) — System health and diagnostics
+- [GetMattered Tracking API](https://apis.io/apis/getmattered/getmattered-tracking-api/) — The tracking API from GetMattered — 3 operation(s) for tracking.
+- [GetMattered User Documents API](https://apis.io/apis/getmattered/getmattered-user-documents-api/) — The user-documents API from GetMattered — 16 operation(s) for user-documents.
+- [GetMattered User Preferences API](https://apis.io/apis/getmattered/getmattered-user-preferences-api/) — The user-preferences API from GetMattered — 1 operation(s) for user-preferences.
+- [GetMattered Account API](https://apis.io/apis/getmattered/getmattered-account-api/) — The account API from GetMattered — 5 operation(s) for account.
+- [GetMattered Public Blog Votes API](https://apis.io/apis/getmattered/getmattered-public-blog-votes-api/) — Anonymous "Was this article helpful?" votes on blog posts.
+- [GetMattered Linked In API](https://apis.io/apis/getmattered/getmattered-linked-in-api/) — The Linked In API from GetMattered — 3 operation(s) for linked in.
 
 ### Published properties
 
@@ -129,111 +131,116 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Model Context Protocol servers that expose the API to agents.
 
-- [AI Applyd](https://apis.io/servers/aiapplyd/ai-applyd/)
+- [GetMattered](https://apis.io/servers/getmattered/getmattered/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Aiapplyd Agentic Access](https://apis.io/agentic-access/aiapplyd/aiapplyd-agentic-access/)
+- [GetMattered Agentic Access](https://apis.io/agentic-access/getmattered/getmattered-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (4)
 
 The data models the API reads and writes.
 
-- [Moved to /providers/aiapplyd/](https://apis.io/schemas/aiapplyd/aiapplyd-apply-heartbeat-body/)
-- [AutoSetupRequest](https://apis.io/schemas/aiapplyd/aiapplyd-auto-setup-request/)
-- [PatchUserPreferences](https://apis.io/schemas/aiapplyd/aiapplyd-patch-user-preferences/)
-- [Moved to /providers/aiapplyd/](https://apis.io/schemas/aiapplyd/aiapplyd-post-ai-data-permission-data/)
-- [UpdatePreferencesRequest](https://apis.io/schemas/aiapplyd/aiapplyd-update-preferences-request/)
-- [UpsertApplicationProfile](https://apis.io/schemas/aiapplyd/aiapplyd-upsert-application-profile/)
+- [AutoSetupRequest](https://apis.io/schemas/getmattered/getmattered-auto-setup-request/)
+- [PatchUserPreferences](https://apis.io/schemas/getmattered/getmattered-patch-user-preferences/)
+- [UpdatePreferencesRequest](https://apis.io/schemas/getmattered/getmattered-update-preferences-request/)
+- [UpsertApplicationProfile](https://apis.io/schemas/getmattered/getmattered-upsert-application-profile/)
 
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
 
-- [Aiapplyd Context](https://apis.io/jsonld/aiapplyd/aiapplyd-context/)
+- [GetMattered Context](https://apis.io/jsonld/getmattered/getmattered-context/)
 
 #### Overlays (46)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Aiapplyd Account Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-account-api-phrasing-overlay/)
-- [Aiapplyd Achievements Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-achievements-api-phrasing-overlay/)
-- [Aiapplyd Ai Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-ai-api-phrasing-overlay/)
-- [Aiapplyd Ai Persona Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-ai-persona-api-phrasing-overlay/)
-- [Aiapplyd Analytics Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-analytics-api-phrasing-overlay/)
-- [Aiapplyd Api Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-api-overlay/)
-- [Aiapplyd Application Profile Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-application-profile-api-phrasing-overlay/)
-- [Aiapplyd Applications Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-applications-api-phrasing-overlay/)
-- [Aiapplyd Ats Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-ats-api-phrasing-overlay/)
-- [Aiapplyd Auth Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-auth-api-phrasing-overlay/)
-- [Aiapplyd Billing Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-billing-api-phrasing-overlay/)
-- [Aiapplyd Blog Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-blog-api-phrasing-overlay/)
-- [Aiapplyd Companies Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-companies-api-phrasing-overlay/)
-- [Aiapplyd Dashboard Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-dashboard-api-phrasing-overlay/)
-- [Aiapplyd Email Preferences Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-email-preferences-api-phrasing-overlay/)
-- [Aiapplyd Follow Ups Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-follow-ups-api-phrasing-overlay/)
-- [Aiapplyd Integrations Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-integrations-api-phrasing-overlay/)
-- [Aiapplyd Job Matches Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-job-matches-api-phrasing-overlay/)
-- [Aiapplyd Jobs Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-jobs-api-phrasing-overlay/)
-- [Aiapplyd Linked In Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-linked-in-api-phrasing-overlay/)
-- [Aiapplyd Locations Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-locations-api-phrasing-overlay/)
-- [Aiapplyd Mcp Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-mcp-api-phrasing-overlay/)
-- [Aiapplyd Notifications Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-notifications-api-phrasing-overlay/)
-- [Aiapplyd Observability Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-observability-api-phrasing-overlay/)
-- [Aiapplyd Onboarding Api Phrasing Overlay](https://apis.io/overlays/aiapplyd/aiapplyd-onboarding-api-phrasing-overlay/)
+- [GetMattered Account Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-account-api-phrasing-overlay/)
+- [GetMattered Achievements Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-achievements-api-phrasing-overlay/)
+- [GetMattered Ai Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-ai-api-phrasing-overlay/)
+- [GetMattered Ai Persona Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-ai-persona-api-phrasing-overlay/)
+- [GetMattered Analytics Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-analytics-api-phrasing-overlay/)
+- [GetMattered Api Overlay](https://apis.io/overlays/getmattered/getmattered-api-overlay/)
+- [GetMattered Application Profile Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-application-profile-api-phrasing-overlay/)
+- [GetMattered Applications Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-applications-api-phrasing-overlay/)
+- [GetMattered Ats Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-ats-api-phrasing-overlay/)
+- [GetMattered Auth Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-auth-api-phrasing-overlay/)
+- [GetMattered Billing Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-billing-api-phrasing-overlay/)
+- [GetMattered Blog Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-blog-api-phrasing-overlay/)
+- [GetMattered Companies Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-companies-api-phrasing-overlay/)
+- [GetMattered Dashboard Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-dashboard-api-phrasing-overlay/)
+- [GetMattered Email Preferences Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-email-preferences-api-phrasing-overlay/)
+- [GetMattered Follow Ups Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-follow-ups-api-phrasing-overlay/)
+- [GetMattered Integrations Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-integrations-api-phrasing-overlay/)
+- [GetMattered Job Matches Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-job-matches-api-phrasing-overlay/)
+- [GetMattered Jobs Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-jobs-api-phrasing-overlay/)
+- [GetMattered Linked In Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-linked-in-api-phrasing-overlay/)
+- [GetMattered Locations Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-locations-api-phrasing-overlay/)
+- [GetMattered Mcp Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-mcp-api-phrasing-overlay/)
+- [GetMattered Notifications Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-notifications-api-phrasing-overlay/)
+- [GetMattered Observability Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-observability-api-phrasing-overlay/)
+- [GetMattered Onboarding Api Phrasing Overlay](https://apis.io/overlays/getmattered/getmattered-onboarding-api-phrasing-overlay/)
 - …and 21 more published on APIs.io
 
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [AI Applyd API Rules](https://apis.io/rules/aiapplyd/aiapplyd-rules/)
+- [GetMattered API Rules](https://apis.io/rules/getmattered/getmattered-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aiapplyd Authentication](https://apis.io/security/aiapplyd/aiapplyd-authentication/)
-- [Aiapplyd Domain Security](https://apis.io/security/aiapplyd/aiapplyd-domain-security/)
-- [Aiapplyd Vulnerability Disclosure](https://apis.io/security/aiapplyd/aiapplyd-vulnerability-disclosure/)
+- [GetMattered Authentication](https://apis.io/security/getmattered/getmattered-authentication/)
+- [GetMattered Domain Security](https://apis.io/security/getmattered/getmattered-domain-security/)
+- [GetMattered Vulnerability Disclosure](https://apis.io/security/getmattered/getmattered-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Aiapplyd Scopes](https://apis.io/scopes/aiapplyd/aiapplyd-scopes/)
+- [GetMattered Scopes](https://apis.io/scopes/getmattered/getmattered-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Aiapplyd Plans Pricing](https://apis.io/plans/aiapplyd/aiapplyd-plans-pricing/)
+- [GetMattered Plans Pricing](https://apis.io/plans/getmattered/getmattered-plans-pricing/)
+- [GetMattered Price Estimates](https://apis.io/plans/getmattered/getmattered-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aiapplyd Rate Limits](https://apis.io/rate-limits/aiapplyd/aiapplyd-rate-limits/)
+- [GetMattered Rate Limits](https://apis.io/rate-limits/getmattered/getmattered-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [GetMattered Finops](https://apis.io/finops/getmattered/getmattered-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://aiapplyd.com/)
+- [Website](https://getmattered.com/)
 - [Documentation](https://getmattered.com/mcps)
-- [Getting started](https://aiapplyd.com/mcps)
-- [API reference](https://api.aiapplyd.com/api/v1/scalar)
-- [Pricing](https://aiapplyd.com/pricing)
-- [Sign up](https://aiapplyd.com/auth/sign-in)
-- [Support](https://aiapplyd.com/support)
+- [Getting started](https://getmattered.com/mcps)
+- [API reference](https://api.getmattered.com/api/v1/scalar)
+- [Pricing](https://getmattered.com/pricing)
+- [Sign up](https://getmattered.com/auth/sign-in)
+- [Support](https://getmattered.com/support)
 - [Changelog](https://getmattered.com/mcps/changelog)
-- [Blog](https://aiapplyd.com/blog)
+- [Blog](https://getmattered.com/blog)
 - [Security](https://getmattered.com/.well-known/security.txt)
-- [Terms of service](https://aiapplyd.com/legal/terms)
-- [Privacy policy](https://aiapplyd.com/legal/privacy)
-- [GitHub](https://github.com/aiapplyd)
+- [Terms of service](https://getmattered.com/legal/terms)
+- [Privacy policy](https://getmattered.com/legal/privacy)
+- [GitHub](https://github.com/getmattered)
 - [Status](https://getmattered.com/status)
 
 ## API Evangelist rating
@@ -277,16 +284,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 **Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
 
-The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aiapplyd/](https://apis.io/providers/aiapplyd/).
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/getmattered/](https://apis.io/providers/getmattered/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AI Applyd: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GetMattered: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
-- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/aiapplyd/issues/new).
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/getmattered/issues/new).
 - **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
 - **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
