@@ -72,10 +72,9 @@ GetMattered is a job-application automation platform for candidates: it scores a
 
 Everything profiled for GetMattered is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/getmattered/](https://apis.io/providers/getmattered/)** — or go straight to one of the APIs or properties below.
 
-### APIs (48)
+### APIs (47)
 
 - [GetMattered MCP Server](https://apis.io/apis/getmattered/getmattered-mcp-server/) — Hosted remote MCP server (streamable HTTP, with a legacy SSE endpoint; OAuth 2.1 with PKCE, dynamic client registration and Client ID Metadata Documents),…
-- [GetMattered Account API](https://apis.io/apis/getmattered/getmattered-account-api/) — The account API from GetMattered — 3 operation(s) for account.
 - [GetMattered Achievements API](https://apis.io/apis/getmattered/getmattered-achievements-api/) — The achievements API from GetMattered — 1 operation(s) for achievements.
 - [GetMattered AI API](https://apis.io/apis/getmattered/getmattered-ai-api/) — The ai API from GetMattered — 6 operation(s) for ai.
 - [GetMattered AI Persona API](https://apis.io/apis/getmattered/getmattered-ai-persona-api/) — The ai-persona API from GetMattered — 5 operation(s) for ai-persona.
@@ -121,11 +120,17 @@ Everything profiled for GetMattered is published on APIs.io rather than in this 
 - [GetMattered User Preferences API](https://apis.io/apis/getmattered/getmattered-user-preferences-api/) — The user-preferences API from GetMattered — 1 operation(s) for user-preferences.
 - [GetMattered Account API](https://apis.io/apis/getmattered/getmattered-account-api/) — The account API from GetMattered — 5 operation(s) for account.
 - [GetMattered Public Blog Votes API](https://apis.io/apis/getmattered/getmattered-public-blog-votes-api/) — Anonymous "Was this article helpful?" votes on blog posts.
-- [GetMattered Linked In API](https://apis.io/apis/getmattered/getmattered-linked-in-api/) — The Linked In API from GetMattered — 3 operation(s) for linked in.
+- [GetMattered Linked In API](https://apis.io/apis/getmattered/getmattered-linked-in-api/) — Import your LinkedIn profile.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Getmattered Webhooks](https://apis.io/asyncapis/getmattered/getmattered-webhooks/)
 
 #### MCP servers (1)
 
@@ -139,20 +144,42 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [GetMattered Agentic Access](https://apis.io/agentic-access/getmattered/getmattered-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (168)
 
 The data models the API reads and writes.
 
-- [AutoSetupRequest](https://apis.io/schemas/getmattered/getmattered-auto-setup-request/)
-- [PatchUserPreferences](https://apis.io/schemas/getmattered/getmattered-patch-user-preferences/)
-- [UpdatePreferencesRequest](https://apis.io/schemas/getmattered/getmattered-update-preferences-request/)
-- [UpsertApplicationProfile](https://apis.io/schemas/getmattered/getmattered-upsert-application-profile/)
+- [AccountDeletedResponse](https://apis.io/schemas/getmattered/getmattered-account-deleted-response/)
+- [AccountUpdatedResponse](https://apis.io/schemas/getmattered/getmattered-account-updated-response/)
+- [AchievementsResponse](https://apis.io/schemas/getmattered/getmattered-achievements-response/)
+- [ActivityFeedResponse](https://apis.io/schemas/getmattered/getmattered-activity-feed-response/)
+- [ActivitySummaryResponse](https://apis.io/schemas/getmattered/getmattered-activity-summary-response/)
+- [ActivityTimelineResponse](https://apis.io/schemas/getmattered/getmattered-activity-timeline-response/)
+- [AiProcessingConsentRecordedResponse](https://apis.io/schemas/getmattered/getmattered-ai-processing-consent-recorded-response/)
+- [AllPostsWithContentResponse](https://apis.io/schemas/getmattered/getmattered-all-posts-with-content-response/)
+- [AnalyticsResponse](https://apis.io/schemas/getmattered/getmattered-analytics-response/)
+- [AnonymousAtsScoreRequest](https://apis.io/schemas/getmattered/getmattered-anonymous-ats-score-request/)
+- [AnonymousAtsScoreResponse](https://apis.io/schemas/getmattered/getmattered-anonymous-ats-score-response/)
+- [AppleAuthorizationStoredResponse](https://apis.io/schemas/getmattered/getmattered-apple-authorization-stored-response/)
+- [ApplicantAddressChoice](https://apis.io/schemas/getmattered/getmattered-applicant-address-choice/)
+- [ApplicationQuotaResponse](https://apis.io/schemas/getmattered/getmattered-application-quota-response/)
+- [ApplicationResultItemResponse](https://apis.io/schemas/getmattered/getmattered-application-result-item-response/)
+- [ApplicationResultListResponse](https://apis.io/schemas/getmattered/getmattered-application-result-list-response/)
+- [ApplicationsUsageResponse](https://apis.io/schemas/getmattered/getmattered-applications-usage-response/)
+- [ApplyDocumentPatchRequest](https://apis.io/schemas/getmattered/getmattered-apply-document-patch-request/)
+- [ApplyDocumentPatchResponse](https://apis.io/schemas/getmattered/getmattered-apply-document-patch-response/)
+- [ApplyIntentResponse](https://apis.io/schemas/getmattered/getmattered-apply-intent-response/)
+- [ApplyRecommendationRequest](https://apis.io/schemas/getmattered/getmattered-apply-recommendation-request/)
+- [ApplyRecommendationResponse](https://apis.io/schemas/getmattered/getmattered-apply-recommendation-response/)
+- [ArticleVoteCountsResponse](https://apis.io/schemas/getmattered/getmattered-article-vote-counts-response/)
+- [AtsOptimizeTextResponse](https://apis.io/schemas/getmattered/getmattered-ats-optimize-text-response/)
+- [AtsScoreTextResponse](https://apis.io/schemas/getmattered/getmattered-ats-score-text-response/)
+- …and 143 more published on APIs.io
 
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
 
-- [GetMattered Context](https://apis.io/jsonld/getmattered/getmattered-context/)
+- [Getmattered Context](https://apis.io/jsonld/getmattered/getmattered-context/)
 
 #### Overlays (46)
 
@@ -245,29 +272,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 73.9** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 59.2** — strong · rubric 0.27.0 · scored 2026-11-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 91.7 |
-| Contract quality | 65.4 |
+| Discoverability | 88.3 |
+| Contract quality | 66.6 |
 | Contract governance | 22.0 |
-| Operational transparency | 63.2 |
-| Developer ergonomics | 61.9 |
-| Access clarity | 76.3 |
+| Operational transparency | 55.3 |
+| Developer ergonomics | 44.0 |
+| Access clarity | 61.8 |
 
-**Agent readiness 57.8** — agent-ready (gated down from agent-native)
+**Agent readiness 56.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | verified |
+| Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | derived (partial credit) |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | yes |
@@ -281,8 +308,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
 
-**Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/getmattered/](https://apis.io/providers/getmattered/).
 
